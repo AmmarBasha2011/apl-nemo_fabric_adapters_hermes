@@ -1,20 +1,20 @@
 {
-  "name": "nemo_fabric_adapters_hermes",
-  "package": "nemo-fabric-adapters-hermes",
-  "version": "1.0.0",
-  "title": "مكتبة nemo_fabric_adapters_hermes — مكتبة nemo_fabric_adapters للغة APL للغة APL",
-  "description": "مكتبة nemo_fabric_adapters للغة APL. كلمات عربية للغة APL تلف حزمة nemo_fabric_adapters.",
-  "entry": "nemo_fabric_adapters_hermes_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "nemo-fabric-adapters-hermes"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "nemo_fabric_adapters_hermes"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-nemo_fabric_adapters_hermes"
+ "name": "nemo_fabric_adapters_hermes",
+ "package": "nemo-fabric-adapters-hermes",
+ "version": "1.0.0",
+ "title": "مكتبة nemo_fabric_adapters_hermes للغة APL",
+ "description": "مكتبة nemo_fabric_adapters للغة APL. كلمات عربية للغة APL تلف حزمة nemo_fabric_adapters.",
+ "entry": "nemo_fabric_adapters_hermes_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "nemo-fabric-adapters-hermes"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "nemo_fabric_adapters_hermes"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-nemo_fabric_adapters_hermes"
 }
